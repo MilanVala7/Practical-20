@@ -1,0 +1,14 @@
+﻿global using System.Linq.Expressions;
+global using System.Text.Json;
+global using Microsoft.AspNetCore.Mvc;
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.Extensions.Logging;
+global using Practical_20.Data;
+global using Practical_20.DTOs;
+global using Practical_20.Helpers;
+global using Practical_20.Middleware;
+global using Practical_20.Models;
+global using Practical_20.Repositories.Implementations;
+global using Practical_20.Repositories.Interfaces;
+global using Practical_20.Services.Implementations;
+global using Practical_20.Services.Interfaces;
